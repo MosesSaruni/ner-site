@@ -19,14 +19,14 @@ Deleting your Ner account **does not cancel a Ner Premium subscription**. Google
 2. Go to **Settings** → **Delete account**.
 3. Confirm.
 
-Your data is deleted right away and the app starts fresh. Young players see a grown-up check first.
+Your data is removed from our live database right away and the app starts fresh. Young players see a grown-up check first.
 
 ## Option 2: by email
 
 If you no longer have the app installed, email [ner@2ende.com](mailto:ner@2ende.com) with the subject **"Delete my Ner account"** and include:
 
 - If you signed in with Google: send the email **from that Google address**, or tell us the address.
-- If you played as a guest: your **player code** from **Settings** → **Account** in the app. [CHECK: the app doesn't show a player code yet.]
+- If you played as a guest: your **player code**, shown in the app under **Settings** (8 letters and numbers, like `Ab3x-9KqZ`). You can long-press it to copy it.
 
 We'll confirm we've found your account, delete it within **30 days**, and email you when it's done. We may ask a question to check the account is yours.
 
@@ -38,7 +38,7 @@ If you played as a guest, never signed in with Google and no longer have the app
 - Your under-13 flag, time zone, initials, avatar and reminder time
 - Your answers, scores, streak, XP, streak freezes and Quest progress
 - Your group memberships and your scores on group boards
-- Groups you lead [CHECK: decide whether a leader's groups are deleted or handed to another member]
+- Your role as leader of any group: leadership passes to the member who has been in the group longest. A group with no one left in it is deleted
 - Your push notification token
 - Your analytics data in PostHog (13+ players)
 - Your subscription record at RevenueCat
@@ -54,9 +54,9 @@ If you played as a guest, never signed in with Google and no longer have the app
 
 | | Timing |
 | --- | --- |
-| In the app | Right away from our live database |
+| In the app | Removed from our live database right away |
 | By email | Within 30 days of your request |
-| Backups | Deleted data drops out of our database backups within [30] days |
+| Everything, backups included | Within 30 days of your request |
 
 ## Questions
 

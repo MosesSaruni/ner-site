@@ -49,9 +49,9 @@ Google Play handles the payment; we never see your card or bank details. Revenue
 
 When the app crashes or hits an error, it sends a report to Sentry: what went wrong, the app version, the phone model and Android version. We've turned off the sending of personal data such as IP addresses. Reports from 13+ players include their player ID so we can find related errors; **reports from young players carry no player ID**.
 
-### Analytics (13 and over only)
+### Analytics (13 and over, only if you agree)
 
-For players 13 and over, the app sends usage events to PostHog, such as "Stage started", "Stage finished" or "paywall shown", with your player ID, app version and phone type. This tells us which parts of Ner work and which don't. We don't use it for advertising and don't record your screen. **Young players' apps never contact PostHog.**
+The app asks every player aged 13 and over, once, whether they're happy to share usage data. **Only if you say yes**, the app sends usage events to PostHog, such as "Stage started", "Stage finished" or "paywall shown", with your player ID, app version and phone type. This tells us which parts of Ner work and which don't. We don't use it for advertising, don't record your screen, and have turned off PostHog's location lookup, so it doesn't work out where you are. You can change your mind at any time in Settings. **Young players are never asked, and their apps never contact PostHog.**
 
 ### Push notifications (13 and over only)
 
@@ -63,7 +63,8 @@ If the birth year entered on first launch shows the player is under 13, Ner turn
 
 - The app uses only an anonymous player ID. It never links a Google or other account.
 - We collect only what the game needs to run: the player ID, the under-13 flag, time zone, chosen initials and avatar, answers, scores and progress, reminder time and group memberships.
-- No analytics (PostHog), no server push notifications, and no third-party service that collects data for its own purposes.
+- No analytics (PostHog), no server push notifications, and no third-party service that collects data for its own purposes. Our subscription service, RevenueCat, starts only if a grown-up passes the grown-up check to buy Premium.
+- If they join a group (only possible with an invite code), the group's members see their 3-letter initials, avatar and scores, as for every player.
 - Crash reports carry no player ID.
 - Subscribing, sharing and any link out of the app sit behind a grown-up check.
 - We never collect a name, email, birth date, photo or location.
@@ -78,7 +79,7 @@ If you're in the UK, the European Economic Area or another place with similar la
 
 - **To provide the game** (scores, progress, groups, reminders, sign-in, Premium): because it's needed to provide the service you asked for (contract).
 - **Crash reports, security and abuse prevention:** our legitimate interest in keeping Ner working and safe.
-- **Analytics (13+):** our legitimate interest in improving Ner. [CHECK: consent may be required; see note for reviewer.]
+- **Analytics (13+):** your consent, which you can withdraw at any time in Settings.
 
 ## Who helps us run Ner
 
@@ -90,7 +91,7 @@ We use these service providers. They process data only to provide their service 
 | Fly.io | Runs our game server | United States (Virginia) |
 | Neon | Hosts our database | United States (Amazon Web Services, Virginia) |
 | Sentry | Crash and error reports | United States |
-| PostHog | Usage analytics, 13+ only | United States |
+| PostHog | Usage analytics, 13+ players who agree only | United States |
 | RevenueCat | Subscription status | United States |
 | Expo | Push notification delivery, 13+ only | United States |
 | Google Play | App delivery and subscription billing | Google's own privacy policy applies |
@@ -101,9 +102,9 @@ We don't sell your information or share it for advertising. We may disclose info
 
 ## How long we keep it
 
-- **Your account and game data:** while you have an account. If you delete it, it's removed from our live database straight away and from backups within [30] days.
-- **Server request logs:** up to [30] days.
+- **Your account and game data:** while you have an account. When you ask us to delete it, in the app or by email, everything is deleted within 30 days, backups included.
 - **Crash reports (Sentry):** up to 90 days.
+- **Server request logs:** up to [30] days.
 - **Analytics events (PostHog):** up to [12] months, then deleted. Deleting your account deletes your analytics data too.
 - **Anonymous totals**, such as how many players got a question right, are kept because they can't identify you.
 
