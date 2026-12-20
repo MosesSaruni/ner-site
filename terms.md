@@ -5,9 +5,9 @@ permalink: /terms/
 
 # Ner terms of service
 
-**Draft, not yet in effect.** Last updated: 18 December 2026.
+Effective date: 20 December 2026. Last updated: 20 December 2026.
 
-These terms are an agreement between you and [LEGAL NAME], a sole trader based in Kenya at [POSTAL ADDRESS] ("we", "us"), the maker of **Ner: Daily Bible Quiz** ("Ner"). By using Ner you agree to them. If you're under 18, please read them with a parent or guardian.
+These terms are an agreement between you and Moses Saruni Sampao, a sole trader based in Kenya at South C, Nairobi 00100, Kenya ("we", "us"), the maker of **Ner: Daily Bible Quiz** ("Ner"). By using Ner you agree to them. If you're under 18, please read them with a parent or guardian.
 
 ## 1. Ner
 
@@ -59,15 +59,20 @@ Ner will change over time. We may add, change or remove features. If we change t
 
 ## 7. No guarantees
 
-We work hard to keep Ner running and correct, but we provide it "as is". We don't promise it will always be available, free of errors or right about every question. [LAWYER: warranty disclaimer wording.]
+We work hard to keep Ner running and correct, but we provide it "as is". We don't promise it will always be available, free of errors or right about every question. To the extent the law allows, we make no other promises or warranties about Ner. This doesn't affect any rights you have by law that can't be excluded, such as the right in some countries to digital content that matches its description and works as it should.
 
 ## 8. Our responsibility to you
 
-[LAWYER: limitation of liability, to the extent the law allows; it cannot exclude liability for death or personal injury caused by negligence, fraud, or rights consumers have by law.]
+To the extent the law allows:
+
+- we aren't responsible for losses that weren't a foreseeable result of our breaking these terms or of our failing to use reasonable care and skill, or for any business losses (Ner is for personal use);
+- our total responsibility to you for anything to do with Ner is limited to the amount you paid for Ner Premium in the 12 months before the claim, or the equivalent of US$50 if that is more.
+
+Nothing in these terms limits or excludes our responsibility for death or personal injury caused by our negligence, for fraud or fraudulent misrepresentation, or for anything else that can't be limited or excluded by law, including your rights as a consumer.
 
 ## 9. Governing law
 
-These terms are governed by the laws of **Kenya**. If you live in the UK, the EU or another country whose consumer laws give you more protection, those protections still apply to you, and you may bring a claim in the courts where you live. [LAWYER: check this clause.]
+These terms are governed by the laws of **Kenya**. If you live in the UK, the EU or another country whose consumer laws give you more protection, those protections still apply to you, and you may bring a claim in the courts where you live.
 
 ## 10. Contact
 
