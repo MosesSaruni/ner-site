@@ -5,11 +5,11 @@ permalink: /privacy/
 
 # Ner privacy policy
 
-**Draft, not yet in effect.** Last updated: 18 December 2026.
+Effective date: 20 December 2026. Last updated: 20 December 2026.
 
 Ner is a daily Bible quiz game for Android. This policy explains what information the app collects, why, who helps us handle it, and how to delete it. We've tried to keep it short and plain.
 
-**Who we are.** Ner is made by [LEGAL NAME], a sole trader based in Kenya, at [POSTAL ADDRESS]. In this policy "we" and "us" mean [LEGAL NAME]. Contact: [ner@2ende.com](mailto:ner@2ende.com).
+**Who we are.** Ner is made by Moses Saruni Sampao, a sole trader based in Kenya, at South C, Nairobi 00100, Kenya. In this policy "we" and "us" mean Moses Saruni Sampao, the controller of your information. Contact: [ner@2ende.com](mailto:ner@2ende.com).
 
 ## The short version
 
@@ -98,14 +98,14 @@ We use these service providers. They process data only to provide their service 
 
 We don't sell your information or share it for advertising. We may disclose information if the law requires it.
 
-**International transfers.** Our servers are in the United States. If you're outside the US, your information is transferred there. [CHECK: name the safeguard, such as Standard Contractual Clauses in each provider's data processing terms.]
+**International transfers.** Our servers are in the United States. If you're outside the US, your information is transferred there. Where the law requires it, these transfers are protected by the European Commission's Standard Contractual Clauses (and, for the UK, the UK International Data Transfer Addendum) in each provider's data processing terms, or by the provider's certification under the EU-US Data Privacy Framework and its UK and Swiss extensions.
 
 ## How long we keep it
 
 - **Your account and game data:** while you have an account. When you ask us to delete it, in the app or by email, everything is deleted within 30 days, backups included.
 - **Crash reports (Sentry):** up to 90 days.
-- **Server request logs:** up to [30] days.
-- **Analytics events (PostHog):** up to [12] months, then deleted. Deleting your account deletes your analytics data too.
+- **Server request logs:** up to 30 days.
+- **Analytics events (PostHog):** up to 12 months, then deleted. Deleting your account deletes your analytics data too.
 - **Anonymous totals**, such as how many players got a question right, are kept because they can't identify you.
 
 ## Your choices and rights

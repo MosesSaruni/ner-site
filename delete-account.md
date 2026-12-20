@@ -5,9 +5,9 @@ permalink: /delete-account/
 
 # Delete your Ner account and data
 
-**Draft, not yet in effect.** Last updated: 18 December 2026.
+Effective date: 20 December 2026. Last updated: 20 December 2026.
 
-Ner: Daily Bible Quiz is made by [LEGAL NAME]. Every player can delete their account and data, including guests and young players.
+Ner: Daily Bible Quiz is made by Moses Saruni Sampao. Every player can delete their account and data, including guests and young players.
 
 ## Before you delete: cancel Premium first
 
