@@ -110,7 +110,7 @@ We don't sell your information or share it for advertising. We may disclose info
 
 ## Your choices and rights
 
-- **Delete your account** at any time: in the app (Settings → Delete account) or by email. See [Delete your account](../delete-account/).
+- **Delete your account** at any time: in the app (Settings → Delete my data) or by email. See [Delete your account](../delete-account/).
 - **Notifications:** turn them off in your phone's settings.
 - **Access, correct, export or object:** email [ner@2ende.com](mailto:ner@2ende.com). We reply within 30 days.
 - **Complain:** you can complain to your local data protection authority, for example the Office of the Data Protection Commissioner in Kenya, the ICO in the UK, or the authority in your EU country.

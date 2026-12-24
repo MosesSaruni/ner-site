@@ -5,7 +5,7 @@ permalink: /delete-account/
 
 # Delete your Ner account and data
 
-Effective date: 20 December 2026. Last updated: 20 December 2026.
+Effective date: 20 December 2026. Last updated: 24 December 2026.
 
 Ner: Daily Bible Quiz is made by Moses Saruni Sampao. Every player can delete their account and data, including guests and young players.
 
@@ -16,10 +16,10 @@ Deleting your Ner account **does not cancel a Ner Premium subscription**. Google
 ## Option 1: in the app (fastest)
 
 1. Open Ner.
-2. Go to **Settings** → **Delete account**.
-3. Confirm.
+2. Go to **Settings** → **Delete my data**.
+3. Read what will be deleted, tap **Continue**, then tap **Yes, delete it**.
 
-Your data is removed from our live database right away and the app starts fresh. Young players see a grown-up check first.
+You need an internet connection. Your data is removed from our live database and from your phone right away, and the app starts again from its first screen. This works the same way for young players.
 
 ## Option 2: by email
 
