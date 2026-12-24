@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Ner privacy policy
 
-Effective date: 20 December 2026. Last updated: 20 December 2026.
+Effective date: 20 December 2026. Last updated: 24 December 2026.
 
 Ner is a daily Bible quiz game for Android. This policy explains what information the app collects, why, who helps us handle it, and how to delete it. We've tried to keep it short and plain.
 
@@ -14,7 +14,7 @@ Ner is a daily Bible quiz game for Android. This policy explains what informatio
 ## The short version
 
 - You can play without an account, a name or an email address.
-- We collect what the game needs to run: a random player ID, your scores and progress, your time zone, and the 3-letter initials and avatar you pick.
+- We collect what the game needs to run: a random player ID, your answers and how long each took, your scores, streak and progress, your time zone, and the 3-letter initials and avatar you pick.
 - We don't show ads, sell your data, or track you across other apps.
 - Players under 13 play in **Young Player mode**, which collects only what the game needs to run: no analytics, no server push notifications and no sign-in.
 - You can delete your account and data at any time, in the app or by email.
@@ -62,7 +62,7 @@ If you're 13 or over and allow notifications for group and duel alerts, your pho
 If the birth year entered on first launch shows the player is under 13, Ner turns on Young Player mode. In this mode:
 
 - The app uses only an anonymous player ID. It never links a Google or other account.
-- We collect only what the game needs to run: the player ID, the under-13 flag, time zone, chosen initials and avatar, answers, scores and progress, reminder time and group memberships.
+- We collect only what the game needs to run: the player ID, the under-13 flag, time zone, chosen initials and avatar, answers and how long each took, scores, streak, XP, streak freezes and Quest progress, reminder time, groups and question reports.
 - No analytics (PostHog), no server push notifications, and no third-party service that collects data for its own purposes. Our subscription service, RevenueCat, starts only if a grown-up passes the grown-up check to buy Premium.
 - If they join a group (only possible with an invite code), the group's members see their 3-letter initials, avatar and scores, as for every player.
 - Crash reports carry no player ID.
